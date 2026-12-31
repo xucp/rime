@@ -1,0 +1,14 @@
+LICENSE
+  h_ed38e434fe4504 3
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "11.20.1",
+  "base_commit_sha": "421c96afd356be39997a75ed6c0eb97467697977",
+  "prompts": {},
+  "humans": {
+    "h_ed38e434fe4504": {
+      "author": "xucp <chuckxcp@qq.com>"
+    }
+  }
+}
